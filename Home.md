@@ -1,4 +1,6 @@
-# Instituto Tecnológico de Costa Rica
+# VScode Memory Manager
+
+### Intituto Tecnológico de Costa Rica
 
 ### Integrantes:
 

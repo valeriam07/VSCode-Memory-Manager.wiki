@@ -1,1 +1,1 @@
-![](https://github.com/valeriam07/Proyecto-I-Datos-II/blob/master/DiagramaDeClases.png)
+![](https://github.com/valeriam07/Proyecto-I-Datos-II/blob/master/dia.png)

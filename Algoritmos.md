@@ -26,3 +26,10 @@ Esta clase inicializa el cliente en el caso de que el usuario haya seleccionado 
 
 Esta clase es el servidor de la librería, este lee la información enviada por el cliente y la guarda.
 
+## _Interfaz de usuario (parte Typescript)_ 
+
+Contiene las funcionalidades propias del API WebView necesarias para comunicarse con el garbage collector y el json que contiene los datos necesarios para implementar la interfaz de usuario, además de la conexion con la interfaz de usuario propiamete.
+
+## _Interfaz de Usuario (parte HTML)_
+
+En ensa sección está tanto la interfaz como varias funcionalidades del Webview Api para poder usar la misma, en esta hay codigo de Javascript comunicandose con el HTML.
